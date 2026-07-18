@@ -1,0 +1,26 @@
+# Virtual environments
+BACKEND/.venv/
+venv/
+.venv/
+
+# SQLite databases
+*.db
+BACKEND/data/*.db
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest
+.pytest_cache/
+
+# Bob/workshop tooling
+.bob/
+
+# Project docs (workshop-specific)
+docs/
+
+# Environment secrets
+.env
